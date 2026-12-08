@@ -1,86 +1,68 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Christofer Johansson,  IT-Säkerhet och mjukvarutestning student at DU">
+    <meta name="keywords" content="IT-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare, Student, Dalarna University, software developer, Software tester ">
+    <meta name="author" content="Christofer Johansson">
 
-   
-    <head>
-        <link rel="shortcut icon" href="#">
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Erik Eriksson,  specialist snälla anställ mig jag har ingenstans att bo">
-        <meta name="keywords" content="It-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare">
-        <meta name="author" content="Erik Eriksson">
-        <title> Front Page </title>
-        <link rel="stylesheet" href="/CSS/Site.css">
-        <link rel="stylesheet" href="/CSS/Home.css">
-        <script src="/JavaScript/script.js" defer></script>
-    </head>
+    <title> Front Page </title>
+    <link rel="shortcut icon" href="#">
+    <link rel="stylesheet" href="../CSS/Site.css">
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <script src="../JavaScript/script.js" defer></script>
+</head>
 
-    <body>
-        
-            <header class="site-header">
-                <nav class="navigation">
-                    <ul class="navigation__list">
-                        <li class="navigation__item">
-                            <a class="navigation__link navigation__link--active" href="/View/Home.html" aria-current="page">Hem</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Utbildning.html">Utbildning</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Current_projects.html">Nuvarande Projekt</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Kompetenser.html">Kompetenser</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/About-Me.html">Mer om Mig</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link"
-                               href="/View/Kontakta.html">
-                               Kontakta mig
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-            </header>
-            <main>
-        <article class="home-article">
-            <h1 class="home-article__title">Hello Gamers</h1>
-                <p class="home-article__text">Vad rolig att du kikar förbi, Vill du veta mer om mig kan du kika på uppåt där finns lite länkar till mer information om mig</p>
-            <img class="home-article__image" src="/Shared/Images/headshot-960.jpg" alt="Headshot of Erik" style="float:right" fetchpriority=high width="800" height="800"
-            srcset="/Shared/Images/headshot-480.jpg 480w, /Shared/Images/headshot-960.jpg 960w, /Shared/Images/headshot-1280.jpg 1280w"
+<body>
+<header class="site-header">
+    <nav class="navigation">
+        <ul class="navigation__list">
+            <li class="navigation__item">
+                <a class="navigation__link navigation__link--active" href="Home.html" aria-current="page">Home</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Education.html">Education</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Projects.html">Projects</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Skills.html">Skills</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="AboutMe.html">About Me</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Contact.html">Contact Me</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <article class="home-article">
+        <h1 class="home-article__title">Welcome to my homepage</h1>
+            <p class="home-article__text">Excited to have you here, if you look to the top there are a couple of links for more information about me</menu></p>
+
+        <figure style="float: right;">
+            <img class="home-article__image" src="../Shared/Images/gym-960.jpg" alt="Jag framför Charles Bridge i Prag" fetchpriority="high" width="300" height="400"
+            srcset="../Shared/Images/gym-480.jpg 480w, ../Shared/Images/gym-960.jpg 960w, ../Shared/Images/gym-1280.jpg 1280w"
             sizes="(max-width: 480px) 100vw,(max-width: 960px) 70vw,240px">    
-        </article>
-        </main>
-        <footer class="site-footer">
-            <ul class="site-footer__list">
-                <li class="site-footer__item">
-                    <a class="site-footer__link" href="tel:+46710122222">
-                        Ring mig
-                    </a>
-                </li>
-    
-                <li class="site-footer__item">
-                    <a class="site-footer__link" href="mailto:ArondomExample@gmail.com">
-                        Maila mig
-                    </a>
-                </li>
-    
-                <li class="site-footer__item">
-                    <a class="site-footer__link"
-                       href="https://www.linkedin.com"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-                </li>
-            </ul>
-        </footer>
+            <figcaption></figcaption>
+        </figure>
+    </article>
+</main>
+
+<footer class="site-footer">
+    <ul class="site-footer__list">
+        <li class="site-footer__item">
+            <a class="site-footer__link" href="tel:+7745986632">Call Me</a>
+        </li>
+        <li class="site-footer__item">
+            <a class="site-footer__link" href="mailto:Plackers@gmail.com">Mail Me</a>
+        </li>
+    </ul>
+</footer>
 </body>
 </html>
