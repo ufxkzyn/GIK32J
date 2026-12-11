@@ -37,14 +37,15 @@ html{
     display: inline-block;
     transition: transform 0.2s ease;
 }
-.navigation__item{
-}
+
+
 
 /** footer saker **/
 .site-footer{
     font-size: large;
     padding: 4px;
     background: #ffffff;
+    margin-top: auto;
 }
 .site-footer__list{
     margin: 0;
@@ -56,25 +57,25 @@ html{
     flex-wrap: wrap;
     justify-content: center;
 }
-.site-footer__item{
-}
+
 
 .site-footer__link{
     display: inline-block;
     transition: transform 0.2s ease;
 }
 
-.site-footer__link:hover, .footer__link:focus-visible{
+.site-footer__link:hover,
+.site-footer__link:focus-visible {
     transform: scale(1.15);
 }
 
 /** så att header å footer följer baserat på vad man anävnder **/
-@media (min-width: 768px) {
+@media (min-width: 767px) {
     .site-header {
       position: sticky;
       top: 0;
       z-index: 10;}}
-@media (min-width: 768px) {
+@media (min-width: 767px) {
     .site-footer {
       position: sticky;
       bottom: 0;
@@ -83,3 +84,37 @@ html{
 @media (prefers-reduced-motion: reduce) {
     * { transition: none; animation: none; scroll-behavior: auto; }
     }
+
+
+
+
+
+    
+/* Claudes plan här under, ville ha något som är way out of my league, dvs när man hovrar footer/header så gör det de gör */
+/* Matrix scramble effect (used by scramble.js) */
+.scramble {
+    --scramble-noise: #00ff41;  /* "Matrix green" for the random glyphs */
+    --scramble-hit: #ffffff;    /* short flash when a letter locks in */
+    white-space: nowrap;
+    text-decoration: inherit;
+  }
+  
+  .scramble__cell {
+    display: inline-block;      /* lets every letter keep its own fixed-width slot */
+    text-align: center;
+    text-decoration: inherit;   /* inline-blocks don't get the link's underline otherwise */
+  }
+  
+  .scramble__cell--noise {
+    color: var(--scramble-noise);
+    text-shadow: 0 0 6px var(--scramble-noise);
+  }
+  
+  .scramble__cell--hit {
+    color: var(--scramble-hit);
+    text-shadow: 0 0 4px var(--scramble-hit), 0 0 12px var(--scramble-noise);
+  }
+
+/* Respektera den som stängt av animationer i sitt system */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none; animation: none; scroll-behavior: auto; }}

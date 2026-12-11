@@ -42,18 +42,18 @@
 </header>
 
     <main>
-        <h1>Contact information</h1>
+        <h1 class="page-title">Contact information</h1>
         <section class="contact-section">
             <form class="contact-form"
                   id="ContactForm"
-                  action="/php/Tack.php"
+                  action="../php/Tack.php"
                   method="post">
 
                 <fieldset class="contact-form__fieldset">
-                    <legend>Your information</legend>
+                    <legend class="contact-form__legend">Your information</legend>
 
                     <label class="contact-form__label" for="NameInput">
-                        Your name
+                        Your Name
                     </label>
 
                     <input class="contact-form__input"
@@ -74,16 +74,28 @@
                            autocomplete="tel"
                            required>
 
-                    <label class="contact-form__label" for="EmailInput">
-                        Your Email
-                    </label>
 
-                    <input class="contact-form__input"
-                           id="EmailInput"
-                           name="Email"
-                           type="email"
-                           autocomplete="email"
-                           required>
+                        <label class="contact-form__label" for="EmailInput">
+                        Your Email
+                        </label>
+        
+                            <input class="contact-form__input"
+                                   id="EmailInput"
+                                   name="Email"
+                                   type="email"
+                                   autocomplete="email"
+                                   required>
+                        
+
+                    <label class="contact-form__label --contact-form__input--comment" for="CommentInput">
+                        Additional information
+                    </label>                    
+                    <textarea class="contact-form__input contact-form__input--comment"
+                    id="CommentInput"
+                    name="Comment"
+                    type="text"
+                    rows="6"></textarea>
+
                 </fieldset>
 
                 <button
@@ -93,7 +105,7 @@
                 Send
             </button>
             
-            <p data-js-target="contact-info"></p>
+            <p data-js-target="contact-info" aria-live="polite"></p>
             </form>
         </section>
 </main>

@@ -1,0 +1,67 @@
+h1{
+    text-align: center;
+}
+
+.course-table__caption{
+    text-align: left;
+    text-indent: 0;
+    font-style: italic;
+    font-weight: bold;
+    font-size: larger;
+    color:black;
+}
+
+.course-table__heading,
+.course-table__cell {
+    padding: 4px 6px;
+}
+
+.course-table tbody tr:nth-child(odd) {
+    background: #91a491;
+}
+
+
+/* telefon */
+@media (max-width: 767px){
+    .course-table,
+    .course-table tr,
+    .course-table__cell {
+        display: block;}
+
+    .course-table__caption {
+        display: block;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: normal;
+        margin-bottom: 12px;
+    }
+    .course-table thead {
+        display: none;
+    }
+    .course-table tbody{
+        display: block;
+    }
+    .course-table__cell:nth-child(3)::before {
+        content: "Credits: ";
+        font-weight: bold;
+    }
+    .course-table__cell:nth-child(4)::before {
+        content: "Rating: ";
+        font-weight: bold;
+    }
+    .course-table__cell:first-child::before {
+        content: "Course: ";
+        font-weight: bold;
+        font-style: italic;
+    }    
+    .course-table__cell:nth-child(2)::before {
+        content: "Course Code: ";
+        font-weight: bold;
+    }
+    .course-table__cell:nth-child(5)::before {
+        content: "Comment: ";
+        font-weight: bold;
+    }
+
+}
+

@@ -1,0 +1,42 @@
+.skills-table__heading,
+.skills-table__cell {
+    padding: 4px 6px;
+}
+
+.skills-section__title{
+    text-align: center;
+}
+
+.skills-table tbody tr:nth-child(odd) {
+    background: #91a491;
+}
+
+/* telefon */
+@media (max-width: 767px) {
+    .skills-table,
+    .skills-table tbody,
+    .skills-table tr,
+    .skills-table__cell {
+        display: block;
+    }
+
+    .skills-table thead {
+        display: none;
+    }
+
+    /* Shared label styling, written once */
+    .skills-table__cell::before {
+        font-weight: bold;
+    }
+
+    .skills-table__cell:nth-child(1)::before {
+        content: "What: ";
+        font-style: italic;
+    }
+    .skills-table__cell:nth-child(2)::before {
+        content: "Description: ";
+    }
+    .skills-table__cell:nth-child(3)::before {
+        content: "How: ";
+    }
+}
