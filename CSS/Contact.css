@@ -5,13 +5,12 @@
 }
 
 .contact-form__input{
-    border: 1.5px solid;
-    border-color: rgb(99, 139, 133);
+    border: 1.5px solid #1b3829;
+    font: inherit;
 }
 
 .contact-form__fieldset{
-    border: 1.5px solid;
-    border-color: rgb(99, 139, 133);
+    border: 1.5px solid #1b3829;
 }
 
 .contact-form__button{
@@ -19,12 +18,3 @@
     margin-left: auto;
 }
 
-.contact-form__button:hover,
-.contact-form__button:focus-visible {
-    background: #cacaca;
-}
-
-.--contact-form--comment{
-    min-width: 30px;
-    min-height: 30px;
-}

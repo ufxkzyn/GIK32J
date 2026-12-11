@@ -29,8 +29,7 @@ h1{
         display: block;}
 
     .course-table__caption {
-        display: block;
-        font-size: 10px;
+        font-size: 12px;
         font-style: normal;
         font-weight: normal;
         margin-bottom: 12px;

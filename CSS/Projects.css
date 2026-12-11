@@ -17,6 +17,9 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
+}
+
+.projects__title {
     text-align: center;
 }
 

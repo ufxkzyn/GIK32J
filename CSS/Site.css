@@ -1,24 +1,32 @@
 /** alla bodies å mains **/
 body {
-    background: #f0ead6 ;
-    color: black;
-    font-family:Verdana, Tahoma, sans-serif, system-ui;
+    font-family: Verdana, Tahoma, sans-serif;
     background: linear-gradient(to top, #ffffff, #e8dfc4);
-    margin-left: 15;
-    margin-right: 15;
+    line-height: 1.5;
+    margin-left: 15px;
+    margin-right: 15px;
     min-height: 100dvh;
     display: flex;
     flex-direction: column;
 }
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
 html{
     scroll-behavior: smooth;
     min-height: 100%;
 }
 
+a {
+    color: #1b3829;
+}
+
 /** header saker **/
 .site-header{
     font-size: large;
-    padding: 1px;
+    padding: 6px;
     background: #e8dfc4;
 }
 .navigation__list{
@@ -37,7 +45,9 @@ html{
     display: inline-block;
     transition: transform 0.2s ease;
 }
-
+.navigation__link--active {
+    font-weight: bold;
+}
 
 
 /** footer saker **/
@@ -70,16 +80,18 @@ html{
 }
 
 /** så att header å footer följer baserat på vad man anävnder **/
-@media (min-width: 767px) {
+@media (min-width: 768px) {
     .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 10;}}
-@media (min-width: 767px) {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
     .site-footer {
-      position: sticky;
-      bottom: 0;
-      z-index: 10;}}
+        position: sticky;
+        bottom: 0;
+        z-index: 10;
+    }
+}
 /* Respektera den som stängt av animationer i sitt system */
 @media (prefers-reduced-motion: reduce) {
     * { transition: none; animation: none; scroll-behavior: auto; }
@@ -114,7 +126,3 @@ html{
     color: var(--scramble-hit);
     text-shadow: 0 0 4px var(--scramble-hit), 0 0 12px var(--scramble-noise);
   }
-
-/* Respektera den som stängt av animationer i sitt system */
-@media (prefers-reduced-motion: reduce) {
-    * { transition: none; animation: none; scroll-behavior: auto; }}

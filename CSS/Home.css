@@ -59,7 +59,6 @@
   stroke-width: 4;
   stroke-linecap: round;
   stroke-linejoin: round;
-  animation: nudge 1s ease-in-out 1.6s 3;
 }
 
 /* for hiding arow and the last line of text on phone */
